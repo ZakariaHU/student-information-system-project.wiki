@@ -14,7 +14,7 @@ The third week focused on database integration and implementing core application
 - Ensured Docker-based build process remained stable
 - Confirmed successful execution of application within containers
 
-Person 3 – C++ Developer
+## Person 3 - C++ Developer
 - Designed and implemented PostgreSQL database schema
 - Implemented database connection logic in C++
 - Added basic database operations to the application
